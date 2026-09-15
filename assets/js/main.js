@@ -156,9 +156,16 @@
   }
 
   function renderResearch() {
-    document.getElementById("research-framework-image").alt = pick({
+    const image = document.getElementById("research-framework-image");
+    if (!image) return;
+    const src = lang === "en"
+      ? "assets/img/research-framework-en.png"
+      : "assets/img/research-framework.png";
+    image.src = src;
+    image.closest("a").href = src;
+    image.alt = pick({
       zh: "个人研究框架：几何建模、计算机图形学、3D AIGC 和 AI 编程支撑三维几何建模引擎 GME 与工业软件应用（点击查看原图）",
-      en: "Research framework (in Chinese): geometric modeling, computer graphics, 3D AIGC and AI programming supporting the GME engine and industrial software applications. Click to view the full-size image.",
+      en: "Research framework: geometric modeling, computer graphics, 3D AIGC and AI programming supporting the GME engine and industrial software applications. Click to view the full-size image.",
     });
   }
 
