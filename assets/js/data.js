@@ -15,8 +15,8 @@ window.SITE_DATA = {
       en: ["Geometric Modeling", "Computer Graphics", "3D AIGC", "AI Programming"],
     },
     bio: {
-      zh: "2014 年于国防科技大学计算机学院获博士学位，师从李思昆教授；2010 年获国防科技大学硕士学位；2008 年获南京航空航天大学学士学位。2017 至 2021 年在清华大学软件学院从事博士后研究，合作导师为王建民教授。现领导 <b>几何建模引擎研究组（GME Group）</b>。研究兴趣：智能几何建模、工程世界模型。",
-      en: "Enya Shen received his Ph.D. in computer science from the National University of Defense Technology (NUDT) in 2014, advised by Prof. Sikun Li, his M.S. from NUDT in 2010, and his B.S. from Nanjing University of Aeronautics and Astronautics in 2008. From 2017 to 2021, he conducted postdoctoral research at the School of Software, Tsinghua University, under the supervision of Prof. Jianmin Wang. He currently leads the <b>Geometric Modeling Engine Group (GME Group)</b>. His research interests include intelligent geometric modeling and world models for engineering.",
+      zh: "2014 年于国防科技大学计算机学院获博士学位，师从李思昆教授；2010 年获国防科技大学硕士学位；2008 年获南京航空航天大学学士学位。2017 至 2021 年在清华大学软件学院从事博士后研究，合作导师为王建民教授。研究兴趣：智能几何建模、工程世界模型。",
+      en: "Enya Shen received his Ph.D. in computer science from the National University of Defense Technology (NUDT) in 2014, advised by Prof. Sikun Li, his M.S. from NUDT in 2010, and his B.S. from Nanjing University of Aeronautics and Astronautics in 2008. From 2017 to 2021, he conducted postdoctoral research at the School of Software, Tsinghua University, under the supervision of Prof. Jianmin Wang. His research interests include intelligent geometric modeling and world models for engineering.",
     },
   },
 
